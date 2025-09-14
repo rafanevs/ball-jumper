@@ -11,6 +11,7 @@ function App() {
     const canvas = canvasRef.current!;
     const ctx = canvas.getContext("2d")!;
     let animationFrameId: number;
+    
 
     function handleKeyDown (e: KeyboardEvent) {
       if (e.code === "Space" && !spacePressedRef.current) {
